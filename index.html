@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform Persiapan UAS - Metode Kuantitatif</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Aplikasi interaktif untuk persiapan Ujian Akhir Semester mata kuliah Metode Kuantitatif. Latihan soal essay, teori, dan perhitungan lengkap dengan kunci jawaban, rumus, dan referensi.">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Persiapan UAS Metode Kuantitatif</h1>
+            <p>Latihan 20 soal essay terstruktur mencakup PCA, Analisis Klaster, Analisis Diskriminan, dan materi lanjutan. Kerjakan tanpa menyontek, lalu cocokkan jawabanmu!</p>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat-item">Progres Latihan</div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="stat-value" id="statValue">1 / 20</div>
+        </div>
+
+        <div class="question-card">
+            <div class="question-header">
+                <span class="badge" id="currentBadge">Soal 1 dari 20</span>
+                <span style="color: var(--text-muted); font-size: 0.9rem;">📚 Closed Book Simulation</span>
+            </div>
+
+            <div class="question-text" id="questionText">
+                Memuat soal...
+            </div>
+
+            <div class="answer-area">
+                <textarea id="answerInput" placeholder="Ketik jawabanmu di sini... (Tidak dinilai, ini untuk self-assessment)"></textarea>
+            </div>
+
+            <div class="btn-container">
+                <button class="btn btn-primary" id="btnCheck">
+                    <span>Cek Jawaban Rinci</span> 💡
+                </button>
+            </div>
+
+            <div class="answer-reveal" id="answerReveal">
+                
+                <div class="reveal-section reference">
+                    <div class="section-title">📄 Referensi Materi</div>
+                    <div class="section-content" id="referenceContent"></div>
+                </div>
+
+                <div class="reveal-section detail">
+                    <div class="section-title">📝 Penjelasan Rinci</div>
+                    <div class="section-content" id="detailContent"></div>
+                </div>
+
+                <div class="reveal-section algorithm">
+                    <div class="section-title">⚙️ Algoritma & Tahapan</div>
+                    <div class="section-content" id="algorithmContent"></div>
+                </div>
+
+                <div class="reveal-section formula">
+                    <div class="section-title">🧮 Rumus Terkait</div>
+                    <div class="section-content formula-block" id="formulaContent"></div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="navigation">
+            <button class="btn btn-outline" id="btnPrev">← Soal Sebelumnya</button>
+            <button class="btn btn-outline" id="btnNext">Soal Selanjutnya →</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
